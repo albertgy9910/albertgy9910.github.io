@@ -7,11 +7,11 @@ first_name: Albert
 middle_name: Geyang
 last_name: Xu
 email: gxu048@ucr.edu
-description: Ph.D. Student at UC Riverside | Agentic Software Engineering and Reliability of AI Systems
+description: Ph.D. Student at UC Riverside | Agentic Software Engineering, DL Compiler Testing, and Reliability of AI Systems
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
-keywords: Geyang Xu, Albert Xu, UC Riverside, Qian Zhang, RIPLE, PhD, Agentic Software Engineering, Coding Agents, Software Testing, AI Systems Reliability
+keywords: Geyang Xu, Albert Xu, UC Riverside, Qian Zhang, RIPLE, PhD, Agentic Software Engineering, Coding Agents, DL Compilers, Software Testing, AI Systems Reliability
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: ⚛️ # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 

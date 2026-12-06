@@ -7,6 +7,8 @@
       value: gxu048@ucr.edu
     - name: Website
       value: <a href="https://albertgy9910.github.io">albertgy9910.github.io</a>
+    - name: Google Scholar
+      value: <a href="https://scholar.google.com/citations?user=uv-aJMoAAAAJ">Albert Xu</a>
     - name: Location
       value: Riverside, CA
 
@@ -14,7 +16,8 @@
   type: list
   contents:
     - Long-horizon agentic software engineering
-    - Testing and reliability of AI coding agents
+    - Multi-agent delivery and reliability of coding agents
+    - Testing deep-learning compilers
     - Software engineering for machine learning
 
 - title: Education
@@ -22,35 +25,53 @@
   contents:
     - title: Ph.D. in Computer Science
       institution: University of California, Riverside
-      year: 2026 – Present
+      year: 2026 – 2029
+      location: Riverside, CA
       description:
+        - "Research: LLM agents, software engineering, and machine learning"
         - 'Advisor: <a href="https://www.cs.ucr.edu/~qzhang/">Prof. Qian Zhang</a>'
-        - "Expected 2029"
+        - "Expected June 2029"
 
-    - title: Master of Science in Computer Science
+    - title: M.S. in Computer Science
       institution: University of California, San Diego
       year: 2022 – 2024
+      location: La Jolla, CA
       description:
         - "GPA: 3.87/4.0"
 
-    - title: Bachelor of Science in Computer Science
-      institution: University of Liverpool, UK
+    - title: B.S. in Computer Science
+      institution: University of Liverpool
       year: 2018 – 2022
+      location: Liverpool, UK
       description:
         - "GPA: 3.93/4.0 (top 3%)"
 
 - title: Publications
   type: time_table
   contents:
+    - title: "Tensor-Algebraic Property Skeletons: Guiding Agents to Construct Semantic Oracles for DL Compilers"
+      institution: arXiv
+      year: 2026
+      description:
+        - "Y. Qiu, G. Xu, B. Limpanukorn, S. Lee, J. Wang, M. Kim, Q. Zhang"
+        - 'arXiv: <a href="https://arxiv.org/abs/2606.06747">https://arxiv.org/abs/2606.06747</a>'
+
+    - title: "Revealing Compiler-Platform Interaction Issues in Deep Learning Pipelines through Cross-Layer Constraints"
+      institution: arXiv
+      year: 2026
+      description:
+        - "Y. Qiu, J. Wang, G. Xu, B. Limpanukorn, M. Kim, Q. Zhang"
+        - 'arXiv: <a href="https://arxiv.org/abs/2606.18421">https://arxiv.org/abs/2606.18421</a>'
+
     - title: "Precedent or Intent? What Coding Agents Follow When Evolving Existing Code"
-      institution: "Under review at SANER 2027"
+      institution: Under review at SANER 2027
       year: 2026
       description:
         - "H. Zhu, G. Xu, Z. Yang, J. Wang, Q. Zhang"
         - 'arXiv: <a href="https://arxiv.org/abs/2610.38244">https://arxiv.org/abs/2610.38244</a>'
 
     - title: "Stress-Testing ML Pipelines with Adversarial Data Corruption"
-      institution: "VLDB 2026, PVLDB 18(11)"
+      institution: VLDB 2026, PVLDB 18(11)
       year: 2025
       description:
         - "J. Zhu, G. Xu, F. Lorenzi, B. Glavic, B. Salimi"
@@ -60,13 +81,32 @@
 - title: Research Experience
   type: time_table
   contents:
+    - title: Graduate Student Researcher
+      institution: UC Riverside, RIPLE Group
+      year: 2026 – Present
+      location: Riverside, CA
+      description:
+        - title: "Multi-Agent LLM Systems — delivery of sub-agent findings (project lead, ongoing)"
+          contents:
+            - "Empirical study of multi-agent orchestration: traced 239 sub-agent findings in 90 failed public runs of Claude Code, Codex CLI, and Kimi Code; 29% of verifiable findings (34/116) never reached the main agent."
+            - "Identified the delivery mechanisms in open-source orchestration code (Rust, TypeScript). On one SWE-bench task, returning an interrupted sub-agent’s finding with its code location turned 0/3 passing runs into 3/3."
+        - title: "Coding-Agent Study — Precedent or Intent (2nd author, under review)"
+          contents:
+            - "Co-designed a large-scale evaluation of LLM coding agents (5,625 trials): they follow repository precedent over their own defaults in 359/360 trials, unless a written rule overrides it (59/60 vs. 38/60 for code examples alone)."
+            - "Showed that placement beats count: 3 local example files yield 96% adoption vs. 4% for sibling files."
+        - title: "Propilot and XCheck — testing for reliable DL compilers (2nd / 3rd author, arXiv)"
+          contents:
+            - "Led Propilot’s evaluation on 161 faulty TVM versions (100 detected vs. 53 for agent-only); tests found 96 compiler root causes."
+            - 'Co-developed XCheck’s fuzzer: 36 issues across TVM, ONNX-MLIR, and GeneSys, 8 fixed by developers. <a href="https://arxiv.org/abs/2606.18421">arXiv</a>.'
+
     - title: Research Engineer
       institution: UCSD Halıcıoğlu Data Science Institute
       year: 2023 – 2024
+      location: La Jolla, CA
       description:
         - 'Advisor: <a href="https://bsalimi.github.io/">Prof. Babak Salimi</a>'
         - "Built the error-injection pipeline of a black-box ML stress tester (beam search + Optuna Bayesian optimization)."
-        - "Co-authored SAVAGE, published in PVLDB 18(11) / VLDB 2026."
+        - "Benchmarked 8 data-cleaning, 4 debiasing, and 2 uncertainty-quantification methods; at 10% corruption the framework cut AUC to 0.58 vs. 0.79–0.85 for random corruption and gradient-based poisoning."
 
 - title: Professional Experience
   type: time_table
@@ -74,25 +114,31 @@
     - title: Manufacturing Data Analyst
       institution: Fuyao Glass America Inc.
       year: 2025 – 2026
+      location: Moraine, OH
       description:
         - "Built Python/SQL pipelines that fuse machine and inspection-system data with coating and tempering signals."
         - "Productionized the pipelines as cron jobs with alerts and access control: 99.3% job success, 2.4 hrs/week less downtime."
-        - "Shipped role-based dashboards tracking OEE, FPY, scrap, and changeover; ran A/B and DOE setpoint studies for process tuning."
 
     - title: Back-end Engineer
       institution: 4Pexonic Inc.
       year: 2024 – 2025
+      location: San Diego, CA
       description:
-        - "Developed an academic impact analysis platform mining citation patterns across tens of thousands of records using Node.js, MongoDB, and Next.js with Docker, serving university researchers and policy institutions."
-        - "Built two-tier caching (in-process LRU + Redis), cutting median and p95 latency by 40%."
-        - "Integrated gRPC microservices; implemented bcrypt/session auth and Nginx TLS."
+        - "Developed an academic impact analysis platform mining citation patterns across tens of thousands of records (Node.js, MongoDB, Next.js, Docker)."
+        - "Cut median and p95 latency by 40% with two-tier caching (in-process LRU + Redis)."
 
 - title: Skills
   type: nested_list
   contents:
-    - title: Languages
+    - title: Languages and Compilers
       items:
-        - Python, Java, Go, SQL, C/C++, JavaScript, R
-    - title: Frameworks and Tools
+        - Python, C/C++, Go, Java, SQL, JavaScript, R, CUDA
+        - TVM, MLIR/ONNX-MLIR
+    - title: ML and Testing
       items:
-        - Docker, Git, PyTorch, Optuna, LangGraph, Jupyter
+        - PyTorch, ONNX Runtime, scikit-learn, NumPy, Optuna
+        - pytest, llvm-cov, CMake/Ninja, Docker, Git
+    - title: Systems and AI Tools
+      items:
+        - gRPC, Node.js, MongoDB, Redis, AWS
+        - LLM agents (LangGraph, Claude Code, Codex), RAG (pgvector)

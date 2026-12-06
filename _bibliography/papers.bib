@@ -1,6 +1,38 @@
 ---
 ---
 
+@misc{qiu2026propilot,
+  abbr={arXiv},
+  title={Tensor-Algebraic Property Skeletons: Guiding Agents to Construct Semantic Oracles for DL Compilers},
+  author={Qiu, Yuxin and Xu, Geyang and Limpanukorn, Ben and Lee, Seongmin and Wang, Jiyuan and Kim, Miryung and Zhang, Qian},
+  year={2026},
+  eprint={2606.06747},
+  archivePrefix={arXiv},
+  primaryClass={cs.SE},
+  url={https://arxiv.org/abs/2606.06747},
+  arxiv={2606.06747},
+  pdf={https://arxiv.org/pdf/2606.06747},
+  selected={true},
+  bibtex_show={true},
+  abstract={Deep learning (DL) compilers optimize tensor computation graphs through transformations that can silently change what a model computes. Existing work generates well-formed computation graphs and tensor inputs but typically judges results through crashes or differential comparison. Tensor algebra offers stronger oracles, such as commutativity and reduction decomposition, but turning an identity into an executable check requires selecting applicable operators, valid inputs, and precision-aware comparisons. We present Propilot, an agentic testing framework that guides LLM agents to construct semantic oracles from tensor algebra. Its core abstraction, the property skeleton, couples a relation with applicability conditions and an oracle template whose compiler-specific slots the agent fills. Propilot comes with sixteen skeletons and twenty data generators. It validates each test before execution and uses rejection reasons, execution results, and usage records to steer generation toward untested combinations. We evaluate Propilot with six agents on three DL compilers against Agent-Only, which uses the same agents without Propilot. Propilot detects 96 distinct compiler root causes, including 25 with silent wrong outputs that Agent-Only misses. It also generates 85.34\% fewer invalid tests and covers at least 2.73 times as many operator-property pairs on each compiler. On 161 faulty TVM versions, Propilot detects 100, against 53 for Agent-Only.}
+}
+
+@misc{qiu2026xcheck,
+  abbr={arXiv},
+  title={Revealing Compiler-Platform Interaction Issues in Deep Learning Pipelines through Cross-Layer Constraints},
+  author={Qiu, Yuxin and Wang, Jiyuan and Xu, Geyang and Limpanukorn, Ben and Kim, Miryung and Zhang, Qian},
+  year={2026},
+  eprint={2606.18421},
+  archivePrefix={arXiv},
+  primaryClass={cs.SE},
+  url={https://arxiv.org/abs/2606.18421},
+  arxiv={2606.18421},
+  pdf={https://arxiv.org/pdf/2606.18421},
+  selected={true},
+  bibtex_show={true},
+  abstract={Deep learning (DL) compilers lower models onto diverse hardware, so their correctness depends on constraints from the model, the compiler, and the target platform. Existing techniques encode only part of these constraints: their tests can be rejected before reaching hardware-dependent logic, and compilation results do not show intermediate compilation states. Compiler-platform interaction issues therefore remain hidden. We propose XCheck, which deterministically extracts cross-layer constraints from documentation, compiler source code, and hardware specifications. It synthesizes models that satisfy all applicable constraints or violate a targeted one, and prioritizes constraints whose tests reach later compilation stages. It also inserts guards into compilers to record how intermediate states relate to quantities of the compiler and the platform, distinguishing compilations that coverage and compilation outcomes treat as the same. On TVM, ONNX-MLIR, and GeneSys, XCheck extracts 987 cross-layer constraints, whereas no baseline encodes a constraint involving the platform. It detects 36 issues, and four baselines miss 72.22\% of them. Of these issues, 21 are compiler-platform interaction issues, and the baselines miss 85.71\% of them. The developers have since fixed eight issues. Prioritization raises the share of tests reaching code generation by up to 8.50 percentage points, and the guards observe 269 distinct intermediate-state behaviors.}
+}
+
 @misc{zhu2026precedent,
   abbr={SANER},
   title={Precedent or Intent? What Coding Agents Follow When Evolving Existing Code},
