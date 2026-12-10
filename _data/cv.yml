@@ -63,8 +63,8 @@
         - "Y. Qiu, J. Wang, G. Xu, B. Limpanukorn, M. Kim, Q. Zhang"
         - 'arXiv: <a href="https://arxiv.org/abs/2606.18421">https://arxiv.org/abs/2606.18421</a>'
 
-    - title: "Precedent or Intent? What Coding Agents Follow When Evolving Existing Code"
-      institution: Under review at SANER 2027
+    - title: "Between Past Implementation and New Intent: What Guides Coding Agents in Software Evolution?"
+      institution: SANER 2027 (Agentic AI4SE Track)
       year: 2026
       description:
         - "H. Zhu, G. Xu, Z. Yang, J. Wang, Q. Zhang"
@@ -90,7 +90,7 @@
           contents:
             - "Empirical study of multi-agent orchestration: traced 239 sub-agent findings in 90 failed public runs of Claude Code, Codex CLI, and Kimi Code; 29% of verifiable findings (34/116) never reached the main agent."
             - "Identified the delivery mechanisms in open-source orchestration code (Rust, TypeScript). On one SWE-bench task, returning an interrupted sub-agent’s finding with its code location turned 0/3 passing runs into 3/3."
-        - title: "Coding-Agent Study — Precedent or Intent (2nd author, under review)"
+        - title: "Coding-Agent Study — Precedent or Intent (2nd author, accepted at SANER 2027 Agentic AI4SE)"
           contents:
             - "Co-designed a large-scale evaluation of LLM coding agents (5,625 trials): they follow repository precedent over their own defaults in 359/360 trials, unless a written rule overrides it (59/60 vs. 38/60 for code examples alone)."
             - "Showed that placement beats count: 3 local example files yield 96% adoption vs. 4% for sibling files."
